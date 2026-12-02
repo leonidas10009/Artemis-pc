@@ -1,5 +1,7 @@
 # Artemis PC 2026
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/leonidas10009)
+
 Cliente de escritorio para **Apollo/Sunshine**, basado en **Moonlight Qt 6.2.0**.
 Es la versión PC del proyecto **Artemis 2026**, con la interfaz y los temas de Apollo 2026.
 
@@ -10,6 +12,10 @@ Es la versión PC del proyecto **Artemis 2026**, con la interfaz y los temas de 
 > **Licencia:** GPL-3.0
 
 Este es un fork no oficial. No está afiliado a Moonlight Stream, LizardByte ni ClassicOldSong.
+
+## Apoyar el proyecto
+
+Si Artemis PC 2026 te resulta útil, puedes [invitarme a un café](https://buymeacoffee.com/leonidas10009). Tu apoyo ayuda a mantener el desarrollo y las releases.
 
 ---
 

@@ -246,6 +246,13 @@ ApplicationWindow {
                     onClicked: Qt.openUrlExternally("https://github.com/leonidas10009/Artemis-pc")
                 }
 
+                SidebarButton {
+                    text: qsTr("Support the project")
+                    iconSourceDark: "qrc:/res/coffee.svg"
+                    iconSourceLight: "qrc:/res/coffee-light.svg"
+                    onClicked: Qt.openUrlExternally("https://buymeacoffee.com/leonidas10009")
+                }
+
                 Rectangle {
                     Layout.fillWidth: true
                     Layout.preferredHeight: 1
